@@ -1,0 +1,1 @@
+file_path = "D:/Coding/BIP-39 word/bip39_word.txt" 
